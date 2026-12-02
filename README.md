@@ -27,6 +27,7 @@ and improve. Add the store once, then install only the modules you want.
 | 🖼️ **Upscayl** | `upscayl` | Upscales images with Upscayl / Real-ESRGAN models. | `.upscale` · `.upmodels` · `.upcancel` · `.upsetup` |
 | ✨ **RandomReact** | `RandomReact` | Adds random reactions in selected groups. | `.react [chance]` |
 | 💬 **RandomReply** | `RandomReply` | Randomly reacts to and replies in selected groups. | `.rrtoggle` |
+| 🦊 **KitsuneSpy** | `KitsuneSpy` | Keeps deleted and edited private messages with their media: voice and video messages, photos, videos, GIFs, and files. | `.kitsune` · `.kdump` · `.kexport` · `.kfind` · `.kcache` |
 
 > [!TIP]
 > Open `.config <ModuleName>` in Shizu to see each module’s available settings.
@@ -75,8 +76,9 @@ The store index lives in [`modules/all.txt`](modules/all.txt). To add a module:
 ## Credits
 
 RandomReact is based on [sh1tn3t’s Sh1t-UB module](https://github.com/sh1tn3t/Sh1t-UB).
-RandomReply originates from an archfemboy Hikka module. Their attribution and
-license notices remain in the corresponding source files.
+RandomReply originates from an archfemboy Hikka module. KitsuneSpy is by
+[hikamoru](https://t.me/hikamor). Their attribution and license notices remain
+in the corresponding source files.
 
 <div align="center">
 

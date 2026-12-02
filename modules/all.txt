@@ -4,3 +4,4 @@ currency
 upscayl
 AIManager
 Forwarder
+KitsuneSpy
